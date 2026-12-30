@@ -191,8 +191,7 @@ uniq(category, code)
 
 ### 3.5 档案库
 
-**archive_categories**：`id, parent_id, name, code, path, sort_order`
-**archive_items**
+**archive_categories**：`id, parent_id, name, code, path, sort_order` **archive_items**
 ```
 id, employee_id→employees, category_id→archive_categories,
 title, file_meta(JSONB)  文件名/大小/类型/存储key, storage_ref,
@@ -207,8 +206,7 @@ approval_id→approval_instances, due_date(DATE), borrowed_at, returned_at
 
 ### 3.6 合同
 
-**contract_templates**：`id, name, type, content(TEXT/JSONB), enabled`
-**contracts**
+**contract_templates**：`id, name, type, content(TEXT/JSONB), enabled` **contracts**
 ```
 id, contract_no(uniq), employee_id→employees, template_id→contract_templates,
 type           fixed_term|open_ended|intern|labor_dispatch
@@ -220,9 +218,7 @@ prev_contract_id→contracts(续签链), salary_band, terms(JSONB)
 
 ### 3.7 任职奖惩
 
-**qualifications**：`id, employee_id, name, level, granted_at, expire_at, evidence(JSONB)`
-**promotions**：`id, employee_id, from_level, to_level, effective_date, process_id, reason`
-**rewards_punishments**
+**qualifications**：`id, employee_id, name, level, granted_at, expire_at, evidence(JSONB)` **promotions**：`id, employee_id, from_level, to_level, effective_date, process_id, reason` **rewards_punishments**
 ```
 id, employee_id→employees, kind  reward|punishment,
 category, title, reason, amount(NUMERIC,nullable),
@@ -232,8 +228,7 @@ effective_date(DATE), attachment(JSONB), recorded_by→users
 
 ### 3.8 员工关怀
 
-**care_rules**：`id, type birthday|anniversary|festival, name, advance_days, template(TEXT), enabled`
-**care_records**
+**care_rules**：`id, type birthday|anniversary|festival, name, advance_days, template(TEXT), enabled` **care_records**
 ```
 id, employee_id→employees, rule_id→care_rules, type,
 care_date(DATE), method  message|gift|card, status pending|done,
@@ -243,8 +238,7 @@ remark, operator_id→users
 ### 3.9 统计 / 报表
 
 - 统计分析主要用**聚合查询/视图**（无核心新表）；可加**物化视图** `mv_headcount_by_dept` 等并定时刷新。
-**report_templates**：`id, name, type, columns(JSONB), filters(JSONB), group_by(JSONB), format excel|pdf, enabled`
-**report_jobs**：`id, template_id, params(JSONB), schedule(cron, nullable), status, last_run_at, output_ref, created_by`
+**report_templates**：`id, name, type, columns(JSONB), filters(JSONB), group_by(JSONB), format excel|pdf, enabled` **report_jobs**：`id, template_id, params(JSONB), schedule(cron, nullable), status, last_run_at, output_ref, created_by`
 
 ### 3.10 动态与审计
 

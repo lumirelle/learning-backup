@@ -43,10 +43,8 @@
 
 如：
 
-- 一张 xml 格式的表示首页的图标，它的颜色是黑色，大小
-  24dp，应该命名为：图标_首页_黑色_24dp.xml，即 ic_home_black_24dp.xml
-- 一张 xml 格式的 search view 控件的背景图，应该命名为：背景_search_view.xml，即
-  bg_search_view.xml
+- 一张 xml 格式的表示首页的图标，它的颜色是黑色，大小 24dp，应该命名为：图标_首页_黑色_24dp.xml，即 ic_home_black_24dp.xml
+- 一张 xml 格式的 search view 控件的背景图，应该命名为：背景_search_view.xml，即 bg_search_view.xml
 
 图片类型英文对照表：
 
@@ -67,8 +65,7 @@
 
 - 一个作用于 MainActivity 的布局应该命名为：activity_main.xml
 - 一个作用于 MineFragment 的布局应该命名为：fragment_mine.xml
-- 一个作用于 AbcActivity 中的 ListView 或 RecycleView，用来展示物流进度
-  LogisticsProgress 的 Item 的布局应该命名为：item_logistics_progress_activity_abc.xml
+- 一个作用于 AbcActivity 中的 ListView 或 RecycleView，用来展示物流进度 LogisticsProgress 的 Item 的布局应该命名为：item_logistics_progress_activity_abc.xml
 
 布局描述意义同图片描述。
 
@@ -80,9 +77,7 @@
 
 每个人开发一个分支，每写完一部分功能（或一个模块）记得提交代码并推送到远程仓库，合并到主分支。
 
-为了最后好合并和课设的质量高，每个人可以 **修改的** Java
-代码范围规定是“分工”里面分配的包 + 存放监听器实现的 common.interfaces.listener
-包，Java 代码也要写在分配的包里。
+为了最后好合并和课设的质量高，每个人可以 **修改的** Java 代码范围规定是“分工”里面分配的包 + 存放监听器实现的 common.interfaces.listener 包，Java 代码也要写在分配的包里。
 
 至于图片、布局文件一样只能修改、删除自己创建的，当然，res 目录下资源文件是可以共用的，看着来咯。
 
@@ -90,21 +85,17 @@
 
 完成项：
 
-- [x] 包裹数据类 Parcel
-  以及相关联的数据类、枚举类：`.common.bean`，`.common.bean.type`
+- [x] 包裹数据类 Parcel 以及相关联的数据类、枚举类：`.common.bean`，`.common.bean.type`
 - [x] 保存配置的配置类：`.common.config`
 - [x] 包含界面跳转逻辑的监听器实现：`.common.listenter.impl`
-- [x] 
-  服务器请求器以及访问服务器时使用的回调方法接口：`.common.server`，`.common.server.callback`
+- [x] 服务器请求器以及访问服务器时使用的回调方法接口：`.common.server`，`.common.server.callback`
 - [x] 工具类 `.common.util`
 - [x] Main Activity 部分 `.main.MainActivity`
 - [x] 首页 Home Fragment 部分 `.main.home`
 - [x] 包裹详情 Activity 部分 `.parceldetails`
 - [x] 寄件 Activity 部分 `.parceldispatch`
 - [x] 身份码 Activity 部分 `.identitycode`
-- [x] 
-  浅色/深色主题适配 `/res/values/themes.xml`，`/res/values-night/themes.xml`，`/res/values/attr.xml`
-  和 `/res/values/colors.xml`
+- [x] 浅色/深色主题适配 `/res/values/themes.xml`，`/res/values-night/themes.xml`，`/res/values/attr.xml` 和 `/res/values/colors.xml`
 
 目标完成项（按从上到下的顺序完成）：
 
